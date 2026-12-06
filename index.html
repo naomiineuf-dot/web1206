@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>부산시 2027년도 본예산안 | 미래 대전환의 중심, 해양수도 부산</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    @font-face {
+      font-family: 'BusanDandi';
+      src: url('부산단디고딕B.ttf') format('truetype');
+      font-weight: 700;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-page: #F7F6F2;
+      --surface-card: #FFFFFF;
+      --surface-subtle: #F8FAFC;
+      --surface-navy: #102A43;
+      --surface-navy-mid: #1B3B5F;
+
+      --border-light: #E5E7EB;
+      --border-mid: #CBD5E1;
+
+      --text-primary: #1E293B;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+
+      --brand-navy: #102A43;
+      --brand-blue: #0284C7;
+      --brand-teal: #059669;
+      --brand-coral: #E11D48;
+      --brand-amber: #D97706;
+      --brand-sky: #E0F2FE;
+
+      --font-display: 'BusanDandi', 'Noto Sans KR', sans-serif;
+      --font-sans: 'Inter', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --shadow-sm: 0 2px 8px rgba(16, 42, 67, 0.05);
+      --shadow-md: 0 12px 28px rgba(16, 42, 67, 0.09);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Accent Line */
+    .top-bar-accent {
+      height: 4px;
+      background: linear-gradient(90deg, #0284C7 0%, #059669 35%, #F59E0B 70%, #E11D48 100%);
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    /* Sticky Executive Header */
+    .site-header {
+      position: sticky;
+      top: 3px;
+      z-index: 900;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: linear-gradient(135deg, #0B1F3A 0%, #0E6BA8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--brand-navy);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--brand-blue);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+      font-family: var(--font-sans);
+    }
+
+    .btn-primary {
+      background: var(--brand-blue);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: #0A5688;
+      transform: translateY(-1px);
+    }
+
+    .btn-navy {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+    }
+
+    .btn-navy:hover {
+      background: var(--surface-navy-mid);
+    }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--text-primary);
+      border-color: var(--border-mid);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-subtle);
+      border-color: var(--brand-blue);
+      color: var(--brand-blue);
+    }
+
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* Hero Banner (Maritime & Sunrise Gradient) */
+    .hero-section {
+      background: linear-gradient(125deg, #0F2942 0%, #154360 48%, #0E7490 85%, #115E59 100%);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(circle at 85% 20%, rgba(251, 146, 60, 0.24) 0%, transparent 42%),
+        radial-gradient(circle at 15% 85%, rgba(52, 211, 153, 0.18) 0%, transparent 45%),
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-glow {
+      position: absolute;
+      right: -100px;
+      top: -120px;
+      width: 480px;
+      height: 480px;
+      background: radial-gradient(circle, rgba(244, 63, 94, 0.2) 0%, rgba(251, 191, 36, 0.12) 40%, transparent 72%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 56px 24px 52px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 4px;
+      background: rgba(14, 107, 168, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #BAE6FD;
+    }
+
+    .hero-date {
+      font-size: 12.5px;
+      color: #94A3B8;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(32px, 4.2vw, 48px);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      color: #FFFFFF;
+    }
+
+    .hero-title span {
+      color: #38BDF8;
+    }
+
+    .hero-desc {
+      font-size: 15.5px;
+      color: #CBD5E1;
+      max-width: 720px;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-top: 3px solid #38BDF8;
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      backdrop-filter: blur(10px);
+    }
+    .kpi-card:nth-child(2) { border-top-color: #34D399; }
+    .kpi-card:nth-child(3) { border-top-color: #FBBF24; }
+    .kpi-card:nth-child(4) { border-top-color: #FB7185; }
+
+    .kpi-label {
+      font-size: 12px;
+      color: #94A3B8;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .kpi-value {
+      font-size: 25px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-delta {
+      margin-top: 4px;
+      font-size: 12px;
+      color: #7DD3FC;
+      font-weight: 500;
+    }
+
+    /* Main Content Container */
+    .main-container {
+      max-width: 1200px;
+      margin: 32px auto 64px;
+      padding: 0 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .panel {
+      background: var(--surface-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      padding: 36px 40px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-light);
+      flex-wrap: wrap;
+    }
+
+    .panel-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-blue);
+      margin-bottom: 4px;
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: clamp(22px, 2.5vw, 28px);
+      color: var(--text-primary);
+      letter-spacing: -0.015em;
+    }
+
+    .panel-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Video & Document Section */
+    .media-layout {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .video-box {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background: #0F172A;
+      box-shadow: var(--shadow-md);
+    }
+
+    .video-box video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+    }
+
+    .video-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--surface-subtle);
+      border-top: 1px solid var(--border-light);
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .speed-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .speed-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .chip-btn {
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid var(--border-mid);
+      background: #FFFFFF;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip-btn:hover {
+      border-color: var(--brand-blue);
+      color: var(--brand-blue);
+    }
+
+    .chip-btn.active {
+      background: var(--brand-navy);
+      color: #FFFFFF;
+      border-color: var(--brand-navy);
+    }
+
+    .briefing-sidebar {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .briefing-sidebar h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand-navy);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .meta-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .meta-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .meta-list li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    /* Budget Overview & Charts */
+    .tabs {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      padding: 3px;
+      border-radius: 6px;
+    }
+
+    .tab-btn {
+      padding: 7px 16px;
+      border: none;
+      background: transparent;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: var(--font-sans);
+    }
+
+    .tab-btn.active {
+      background: #FFFFFF;
+      color: var(--brand-navy);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .budget-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table.fin-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fin-table th {
+      text-align: left;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 10px 10px;
+      background: var(--surface-subtle);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-mid);
+    }
+
+    .fin-table th.num,
+    .fin-table td.num {
+      text-align: right;
+    }
+
+    .fin-table td {
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border-light);
+      color: var(--text-secondary);
+    }
+
+    .fin-table tr.total-row td {
+      font-weight: 700;
+      color: var(--brand-navy);
+      background: #F1F5F9;
+    }
+
+    .delta-pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .delta-up {
+      background: #E0F2FE;
+      color: #0369A1;
+    }
+
+    .delta-down {
+      background: #FEE2E2;
+      color: #B91C1C;
+    }
+
+    .chart-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .chart-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 16px;
+    }
+
+    .chart-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    .chart-kpi {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--brand-blue);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bar-chart {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      height: 195px;
+      padding-top: 20px;
+      border-bottom: 1px solid var(--border-mid);
+    }
+
+    .bar-col {
+      flex: 1;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .bar-val {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .bar-fill {
+      width: 100%;
+      max-width: 44px;
+      border-radius: 8px 8px 0 0;
+      background: linear-gradient(180deg, #38BDF8 0%, #0284C7 100%);
+      transition: height 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .bar-fill.amber {
+      background: linear-gradient(180deg, #FBBF24 0%, #D97706 100%);
+    }
+
+    .bar-fill.teal {
+      background: linear-gradient(180deg, #34D399 0%, #059669 100%);
+    }
+
+    .bar-fill.rose {
+      background: linear-gradient(180deg, #FB7185 0%, #E11D48 100%);
+    }
+
+    .bar-labels {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .bar-label {
+      flex: 1;
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .fiscal-strip {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .fiscal-box {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .donut-box {
+      position: relative;
+      width: 84px;
+      height: 84px;
+      flex-shrink: 0;
+    }
+
+    .donut-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand-navy);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .fiscal-copy h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .fiscal-copy p {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* 4 Pillars Interactive Explorer */
+    .pillar-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pillar-tab {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--border-mid);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: var(--font-sans);
+    }
+
+    .pillar-tab:hover {
+      border-color: var(--brand-blue);
+      border-top-color: var(--brand-blue);
+    }
+
+    .pillar-tab[data-pillar="p1"] { border-top-color: #0284C7; }
+    .pillar-tab[data-pillar="p2"] { border-top-color: #D97706; }
+    .pillar-tab[data-pillar="p3"] { border-top-color: #059669; }
+    .pillar-tab[data-pillar="p4"] { border-top-color: #E11D48; }
+
+    .pillar-tab[data-pillar="p1"] .pillar-tab-num { color: #0284C7; }
+    .pillar-tab[data-pillar="p2"] .pillar-tab-num { color: #D97706; }
+    .pillar-tab[data-pillar="p3"] .pillar-tab-num { color: #059669; }
+    .pillar-tab[data-pillar="p4"] .pillar-tab-num { color: #E11D48; }
+
+    .pillar-tab.active[data-pillar="p1"] { border-color: #0284C7; background: #F0F9FF; }
+    .pillar-tab.active[data-pillar="p2"] { border-color: #D97706; background: #FFFBEB; }
+    .pillar-tab.active[data-pillar="p3"] { border-color: #059669; background: #ECFDF5; }
+    .pillar-tab.active[data-pillar="p4"] { border-color: #E11D48; background: #FFF1F2; }
+
+    .pillar-tab-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--brand-blue);
+      margin-bottom: 4px;
+    }
+
+    .pillar-tab-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .pillar-tab-budget {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .explorer-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      margin-bottom: 20px;
+    }
+
+    .search-box {
+      flex: 1;
+      min-width: 240px;
+      padding: 8px 14px;
+      border: 1px solid var(--border-mid);
+      border-radius: 6px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+      color: var(--text-primary);
+      background: #FFFFFF;
+      outline: none;
+    }
+
+    .search-box:focus {
+      border-color: var(--brand-blue);
+      box-shadow: 0 0 0 3px rgba(14, 107, 168, 0.12);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tasks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .task-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--brand-navy);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: box-shadow 0.18s ease;
+    }
+
+    .task-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .task-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .task-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brand-navy);
+    }
+
+    .task-budget {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand-blue);
+      background: var(--brand-sky);
+      padding: 3px 9px;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .proj-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .proj-item {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      padding-left: 12px;
+      position: relative;
+    }
+
+    .proj-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--brand-blue);
+    }
+
+    .status-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-right: 6px;
+    }
+
+    .status-tag.신규 { background: #DBEAFE; color: #1E40AF; }
+    .status-tag.확대 { background: #D1FAE5; color: #065F46; }
+    .status-tag.변경 { background: #FEF3C7; color: #92400E; }
+    .status-tag.계속 { background: #E2E8F0; color: #334155; }
+    .status-tag.마무리 { background: #F1F5F9; color: #475569; border: 1px solid #CBD5E1; }
+
+    /* Download CTA Panel */
+    .cta-panel {
+      background: linear-gradient(135deg, #0B1F3A 0%, #132F54 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .cta-panel h2 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .cta-panel p {
+      font-size: 13.5px;
+      color: #CBD5E1;
+    }
+
+    /* PDF Modal */
+    .pdf-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 2000;
+      padding: 24px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pdf-modal.open { display: flex; }
+
+    .pdf-modal-box {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 1000px;
+      height: 88vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+    }
+
+    .pdf-modal-head {
+      padding: 12px 20px;
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pdf-modal-frame {
+      flex: 1;
+      width: 100%;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding: 0 24px 36px;
+    }
+
+    @media (max-width: 960px) {
+      .kpi-grid, .pillar-tabs { grid-template-columns: repeat(2, 1fr); }
+      .media-layout, .budget-grid, .fiscal-strip, .tasks-grid { grid-template-columns: 1fr; }
+      .panel { padding: 26px 20px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar-accent"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-mark">B</div>
+        <div>
+          <div class="brand-title">부산광역시 2027년도 본예산안</div>
+          <div class="brand-sub">예산담당관 예산총괄팀 · 보도자료 브리핑</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#video-section">발표 영상</a>
+        <a href="#budget-section">예산 총괄</a>
+        <a href="#pillars-section">4대 중점 분야</a>
+        <a href="#download-section">자료 다운로드</a>
+      </nav>
+      <a href="11-9(월)%20보도자료%20요약.pdf" download="11-9(월) 보도자료 요약.pdf" class="btn btn-primary">
+        요약 PDF 다운로드
+      </a>
+    </div>
+  </header>
+
+  <section id="top" class="hero-section">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-meta-row">
+        <span class="hero-badge">부산광역시 2027년도 본예산안 브리핑</span>
+        <span class="hero-date">2026년 11월 9일(월) 배포 · 시의회 제출일 11월 11일(수)</span>
+      </div>
+      <h1 class="hero-title">미래 대전환의 중심,<br /><span>해양수도 부산</span> 2027 예산안</h1>
+      <p class="hero-desc">
+        2027년도 부산광역시 본예산안은 총 <strong>19조 3,513억 원</strong>으로 전년 대비 <strong>7.9%(+1조 4,202억 원)</strong> 증가했습니다.
+        안정적 재정 운용 기조 아래 해양수도·AI·혁신경제·시민행복 등 4대 핵심 분야에 전략적으로 투자합니다.
+      </p>
+      <div class="hero-actions">
+        <a href="11-9(월)%20보도자료%20요약.pdf" download="11-9(월) 보도자료 요약.pdf" class="btn btn-primary">
+          요약 PDF 다운로드 (1.7 MB)
+        </a>
+        <button type="button" id="openPdfPreview" class="btn btn-ghost-light">
+          요약 PDF 미리보기
+        </button>
+        <a href="#video-section" class="btn btn-ghost-light">
+          발표 영상 재생
+        </a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">2027년 본예산안 총계</div>
+          <div class="kpi-value">19조 3,513억 원</div>
+          <div class="kpi-delta">전년 대비 +1조 4,202억 (+7.9%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">일반회계 규모</div>
+          <div class="kpi-value">15조 5,276억 원</div>
+          <div class="kpi-delta">전체 구성비 80.2% (+7.8%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">국고보조금 (이전재원)</div>
+          <div class="kpi-value">7조 7,927억 원</div>
+          <div class="kpi-delta">전체 구성비 40.3% (+10.1%)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">최대 증가율 투자 분야</div>
+          <div class="kpi-value">+30.7%</div>
+          <div class="kpi-delta">① 세계를 연결하는 해양수도 (1조 89억)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-container">
+    <!-- 1. Presentation Video -->
+    <section id="video-section" class="panel">
+      <div class="panel-header">
+        <div>
+          <div class="panel-kicker">01 · PRESENTATION BRIEFING</div>
+          <h2 class="panel-title">보도자료 발표 영상</h2>
+          <p class="panel-desc">2027년도 본예산안 주요 방향과 핵심 사업을 영상으로 확인하세요.</p>
+        </div>
+      </div>
+
+      <div class="media-layout">
+        <div class="video-box">
+          <video id="briefingVideo" controls playsinline preload="metadata">
+            <source src="11-9(월)%20보도자료%20발표자료.mp4" type="video/mp4" />
+            브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+          </video>
+          <div class="video-toolbar">
+            <div class="speed-controls">
+              <span class="speed-label">재생 배속</span>
+              <button type="button" class="chip-btn speed-btn" data-rate="0.8">0.8x</button>
+              <button type="button" class="chip-btn speed-btn active" data-rate="1">1.0x</button>
+              <button type="button" class="chip-btn speed-btn" data-rate="1.25">1.25x</button>
+              <button type="button" class="chip-btn speed-btn" data-rate="1.5">1.5x</button>
+            </div>
+            <a href="11-9(월)%20보도자료%20발표자료.mp4" download="11-9(월) 보도자료 발표자료.mp4" class="chip-btn" style="text-decoration:none;">
+              영상 파일 다운로드
+            </a>
+          </div>
+        </div>
+
+        <aside class="briefing-sidebar">
+          <h3>보도자료 서지 정보</h3>
+          <ul class="meta-list">
+            <li><span>원본 문서</span><strong>11-9(월) 보도자료.pdf (14쪽)</strong></li>
+            <li><span>배포 일시</span><strong>2026년 11월 9일(월) 수시</strong></li>
+            <li><span>시의회 제출</span><strong>2026년 11월 11일(수)</strong></li>
+            <li><span>담당 부서</span><strong>부산시 예산담당관 예산총괄팀</strong></li>
+            <li><span>정책 비전</span><strong>미래 대전환의 중심, 해양수도 부산</strong></li>
+          </ul>
+          <a href="11-9(월)%20보도자료%20요약.pdf" download="11-9(월) 보도자료 요약.pdf" class="btn btn-navy" style="width:100%;">
+            요약 PDF 다운로드
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Budget Overview -->
+    <section id="budget-section" class="panel">
+      <div class="panel-header">
+        <div>
+          <div class="panel-kicker">02 · FISCAL STRUCTURE</div>
+          <h2 class="panel-title">예산안 총괄 및 재원별 규모</h2>
+          <p class="panel-desc">회계별·재원별 세입·세출 규모와 4대 중점 투자 분야별 증가율을 비교할 수 있습니다.</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-budget-tab="account">회계별 총괄 규모</button>
+          <button type="button" class="tab-btn" data-budget-tab="source">재원별 규모</button>
+        </div>
+      </div>
+
+      <div class="budget-grid">
+        <div class="table-wrap" id="budgetTableContainer"></div>
+        <div class="chart-card">
+          <div>
+            <div class="chart-head">
+              <span class="chart-title" id="chartTitle">4대 중점 분야별 예산 증가율</span>
+              <span class="chart-kpi" id="chartKpi">+7.9%</span>
+            </div>
+            <div class="bar-chart" id="barChartContainer"></div>
+            <div class="bar-labels" id="barLabelsContainer"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fiscal-strip">
+        <div class="fiscal-box">
+          <div class="donut-box">
+            <svg viewBox="0 0 100 100" width="84" height="84">
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#E2E8F0" stroke-width="10" />
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#0E6BA8" stroke-width="10"
+                stroke-dasharray="191.48 238.76" stroke-linecap="round" transform="rotate(-90 50 50)" />
+            </svg>
+            <div class="donut-text">80.2%</div>
+          </div>
+          <div class="fiscal-copy">
+            <h4>일반회계 15조 5,276억 원 (구성비 80.2%)</h4>
+            <p>특별회계 3조 8,237억 원(19.8%, 공기업 8,941억 · 기타 2조 9,296억)과 함께 전년 대비 균형 있게 편성되었습니다.</p>
+          </div>
+        </div>
+
+        <div class="fiscal-box">
+          <div class="donut-box">
+            <svg viewBox="0 0 100 100" width="84" height="84">
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#E2E8F0" stroke-width="10" />
+              <circle cx="50" cy="50" r="38" fill="none" stroke="#0D9488" stroke-width="10"
+                stroke-dasharray="126.06 238.76" stroke-linecap="round" transform="rotate(-90 50 50)" />
+            </svg>
+            <div class="donut-text">52.8%</div>
+          </div>
+          <div class="fiscal-copy">
+            <h4>이전재원 확보 강화 (국고보조금 +10.1% · 지방교부세 +28.2%)</h4>
+            <p>국고보조금(7조 7,927억)과 지방교부세(2조 4,137억) 등 중앙이전재원 확대와 지방세(27.8%) 기반을 결합했습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 4대 중점 투자 분야 Explorer -->
+    <section id="pillars-section" class="panel">
+      <div class="panel-header">
+        <div>
+          <div class="panel-kicker">03 · STRATEGIC INVESTMENT PILLARS</div>
+          <h2 class="panel-title">4대 중점 투자 분야 및 세부 사업</h2>
+          <p class="panel-desc">분야별 핵심 추진과제(16개)를 선택하거나 키워드·사업 유형별로 필터링하세요.</p>
+        </div>
+      </div>
+
+      <div class="pillar-tabs" id="pillarSelector"></div>
+
+      <div class="explorer-toolbar">
+        <input type="search" id="projectSearch" class="search-box" placeholder="전체 분야 키워드 검색 (예: 해운기업, AI, 어린이병원, 청년, 통합패스)..." />
+        <div class="filter-group" id="typeFilters">
+          <button type="button" class="chip-btn active" data-type="ALL">전체</button>
+          <button type="button" class="chip-btn" data-type="신규">신규</button>
+          <button type="button" class="chip-btn" data-type="확대">확대</button>
+          <button type="button" class="chip-btn" data-type="변경">변경</button>
+          <button type="button" class="chip-btn" data-type="계속">계속</button>
+          <button type="button" class="chip-btn" data-type="마무리">마무리</button>
+        </div>
+      </div>
+
+      <div class="tasks-grid" id="tasksGrid"></div>
+    </section>
+
+    <!-- 4. Download Banner -->
+    <section id="download-section" class="cta-panel">
+      <div>
+        <h2>전체 요약 보고서 및 발표 영상 내려받기</h2>
+        <p>오프라인 보고 및 상세 사업 검토를 위해 요약 PDF와 발표 MP4 파일을 제공합니다.</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="11-9(월)%20보도자료%20요약.pdf" download="11-9(월) 보도자료 요약.pdf" class="btn btn-primary">
+          요약 PDF 다운로드
+        </a>
+        <a href="11-9(월)%20보도자료%20발표자료.mp4" download="11-9(월) 보도자료 발표자료.mp4" class="btn btn-ghost-light">
+          발표 영상 MP4 다운로드
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    부산광역시 2027년도 본예산안 보도자료 요약 · 출처: 부산광역시 예산담당관 예산총괄팀 (2026. 11. 9.)
+  </footer>
+
+  <!-- PDF Preview Modal -->
+  <div id="pdfModal" class="pdf-modal" role="dialog" aria-modal="true" aria-label="요약 PDF 미리보기">
+    <div class="pdf-modal-box">
+      <div class="pdf-modal-head">
+        <strong style="font-size:14px; color:var(--brand-navy);">11-9(월) 보도자료 요약.pdf</strong>
+        <div style="display:flex; gap:8px;">
+          <a href="11-9(월)%20보도자료%20요약.pdf" download="11-9(월) 보도자료 요약.pdf" class="btn btn-primary" style="padding:6px 14px; font-size:12px;">다운로드</a>
+          <button type="button" id="closePdfPreview" class="btn btn-outline" style="padding:6px 14px; font-size:12px;">닫기</button>
+        </div>
+      </div>
+      <iframe class="pdf-modal-frame" src="11-9(월)%20보도자료%20요약.pdf" title="11-9(월) 보도자료 요약 PDF"></iframe>
+    </div>
+  </div>
+
+  <script>
+    const videoEl = document.getElementById("briefingVideo");
+    document.querySelectorAll(".speed-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".speed-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        videoEl.playbackRate = parseFloat(btn.dataset.rate);
+      });
+    });
+
+    const pdfModal = document.getElementById("pdfModal");
+    document.getElementById("openPdfPreview").addEventListener("click", () => pdfModal.classList.add("open"));
+    document.getElementById("closePdfPreview").addEventListener("click", () => pdfModal.classList.remove("open"));
+    pdfModal.addEventListener("click", (e) => { if (e.target === pdfModal) pdfModal.classList.remove("open"); });
+
+    const accountRows = [
+      { name: "총계", y27: "19조 3,513억", share: "100.0%", y26: "17조 9,311억", diff: "+1조 4,202억", rate: "+7.9%", up: true, total: true },
+      { name: "일반회계", y27: "15조 5,276억", share: "80.2%", y26: "14조 4,046억", diff: "+1조 1,230억", rate: "+7.8%", up: true },
+      { name: "특별회계", y27: "3조 8,237억", share: "19.8%", y26: "3조 5,265억", diff: "+2,972억", rate: "+8.4%", up: true },
+      { name: "└ 공기업", y27: "8,941억", share: "4.6%", y26: "9,214억", diff: "-273억", rate: "-3.0%", up: false },
+      { name: "└ 기타", y27: "2조 9,296억", share: "15.2%", y26: "2조 6,051억", diff: "+3,245억", rate: "+12.5%", up: true }
+    ];
+
+    const sourceRows = [
+      { name: "국고보조금 (이전)", y27: "7조 7,927억", share: "40.3%", y26: "7조 806억", diff: "+7,121억", rate: "+10.1%", up: true },
+      { name: "지방세 (자체)", y27: "5조 3,845억", share: "27.8%", y26: "5조 3,508억", diff: "+337억", rate: "+0.6%", up: true },
+      { name: "지방교부세 (이전)", y27: "2조 4,137억", share: "12.5%", y26: "1조 8,832억", diff: "+5,305억", rate: "+28.2%", up: true },
+      { name: "보전수입·내부거래", y27: "1조 7,769억", share: "9.2%", y26: "1조 6,069억", diff: "+1,700억", rate: "+10.6%", up: true },
+      { name: "세외수입 (자체)", y27: "1조 1,585억", share: "6.0%", y26: "1조 2,142억", diff: "-557억", rate: "-4.6%", up: false },
+      { name: "지방채", y27: "8,250억", share: "4.2%", y26: "7,954억", diff: "+296억", rate: "+3.7%", up: true }
+    ];
+
+    const pillarBars = [
+      { label: "해양수도", val: "+30.7%", pct: 95, cls: "" },
+      { label: "혁신경제", val: "+24.9%", pct: 78, cls: "amber" },
+      { label: "균형성장", val: "+12.8%", pct: 44, cls: "teal" },
+      { label: "시민행복", val: "+11.9%", pct: 41, cls: "rose" }
+    ];
+
+    const sourceBars = [
+      { label: "국고보조금", val: "40.3%", pct: 95, cls: "" },
+      { label: "지방세", val: "27.8%", pct: 68, cls: "amber" },
+      { label: "지방교부세", val: "12.5%", pct: 34, cls: "teal" },
+      { label: "보전수입", val: "9.2%", pct: 26, cls: "rose" },
+      { label: "세외수입", val: "6.0%", pct: 18, cls: "teal" }
+    ];
+
+    function renderBudgetTab(mode) {
+      const rows = mode === "account" ? accountRows : sourceRows;
+      const bars = mode === "account" ? pillarBars : sourceBars;
+      document.getElementById("chartTitle").textContent = mode === "account"
+        ? "4대 중점 분야별 예산 증가율"
+        : "주요 재원별 구성비 (%)";
+      document.getElementById("chartKpi").textContent = mode === "account" ? "+7.9%" : "19.35조";
+
+      document.getElementById("budgetTableContainer").innerHTML = `
+        <table class="fin-table">
+          <thead>
+            <tr>
+              <th>구분</th>
+              <th class="num">2027년도(안)</th>
+              <th class="num">구성비</th>
+              <th class="num">2026년도</th>
+              <th class="num">증감률</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => `
+              <tr class="${r.total ? "total-row" : ""}">
+                <td>${r.name}</td>
+                <td class="num">${r.y27}</td>
+                <td class="num">${r.share}</td>
+                <td class="num">${r.y26}</td>
+                <td class="num"><span class="delta-pill ${r.up ? "delta-up" : "delta-down"}">${r.rate}</span></td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      `;
+
+      document.getElementById("barChartContainer").innerHTML = bars.map(b => `
+        <div class="bar-col">
+          <span class="bar-val">${b.val}</span>
+          <div class="bar-fill ${b.cls}" style="height:${b.pct}%"></div>
+        </div>
+      `).join("");
+
+      document.getElementById("barLabelsContainer").innerHTML = bars.map(b => `
+        <div class="bar-label">${b.label}</div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderBudgetTab(btn.dataset.budgetTab);
+      });
+    });
+    renderBudgetTab("account");
+
+    const pillarsData = [
+      {
+        id: "p1",
+        num: "PILLAR 01",
+        title: "세계를 연결하는 해양수도",
+        budget: "1조 89억 원 (+30.7%)",
+        tasks: [
+          {
+            title: "1. 해양수도 부산 핵심 기반 구축",
+            budget: "2,645억 원 (+879억)",
+            items: [
+              { type: "신규", text: "해운기업 이전 지원 (20억 원, 1인 200만 원 이주정착금 등 7개 항목)" },
+              { type: "확대", text: "유치기업 보조금 (377억 원, 11개 기업) · 지방투자촉진 보조금 (343억 원, 4개사)" },
+              { type: "신규", text: "북극항로 시범운항 지원 (5억 원) · 연관산업 생태계 조성 (5억 원)" },
+              { type: "신규", text: "가덕도 공항복합도시 개발계획 수립 (6억 원) · 부울경 광역급행열차(TRX) 타당성 검토 (7억 원)" },
+              { type: "신규", text: "북항 복합형 돔 아레나 사업화전략 수립 용역 (4억 원) · 함정 MRO 사업 (38억 원)" },
+              { type: "확대", text: "암남동 방재호안 2단계 (250억 원) · 수산식품산업 클러스터 (262억 원)" }
+            ]
+          },
+          {
+            title: "2. 해양 AI 대전환 선도도시",
+            budget: "1,040억 원 (+358억)",
+            items: [
+              { type: "신규", text: "K-해양 AI벨트 조성 세부 실행계획 수립 (5억 원, 항만·국방·조선·문화)" },
+              { type: "계속", text: "명지녹산 에코마린 소부장특화 AX실증산단 구축 (26억 원)" },
+              { type: "신규", text: "명지녹산 엣지 AI데이터 실증센터 (21억 원) · 공조부품 성능평가 인프라 (18억 원)" },
+              { type: "신규", text: "중소기업 맞춤형 AI업무 에이전트 (5억 원) · 소상공인 AI 에이전트 플랫폼 (5억 원)" },
+              { type: "신규", text: "지능형 교통 신호체계 고도화 (19억 원) · 청년 AI 허브 조성 (8억 원)" }
+            ]
+          },
+          {
+            title: "3. 세계가 찾는 라이프스타일 관광도시",
+            budget: "4,028억 원 (+615억)",
+            items: [
+              { type: "확대", text: "관광수용태세 개선사업 (120억 원) · 크루즈 수용태세(12억) 및 유치마케팅(15억)" },
+              { type: "신규", text: "글로벌 관문 관광거점 조성 (18억 원, 유라시아플랫폼 '27.7. 개소)" },
+              { type: "신규", text: "부산형 관광숙박업 전환 지원 (16억 원) · 글로벌 관광특구 육성 (20억 원, 해운대)" },
+              { type: "변경", text: "벡스코 제3전시장 건립 (190억 원, '27.4. 본공사 착공)" },
+              { type: "신규", text: "세계항구도시협회 총회 (14억 원) · 제1회 부산 세계유산 포럼 (20억 원)" },
+              { type: "확대", text: "현대미술관 기획전 (40억 원) · 부산문화재단 지원 (179억 원)" }
+            ]
+          },
+          {
+            title: "4. 시민 체감 모두의 스포츠 도시",
+            budget: "2,376억 원 (+521억)",
+            items: [
+              { type: "확대", text: "공공용지 활용 생활체육시설 확충 (80억 원, 10개소) · 반다비 체육센터 (66억 원)" },
+              { type: "신규", text: "동네체육센터 확충 (20억 원, 10개소) · 에코로드 조성 (6억 원)" },
+              { type: "마무리", text: "엄궁 생활밀착형 국민체육센터 건립 (20억 원, '27.8. 준공)" },
+              { type: "확대", text: "화명 야외수영장 재정비 (31억 원) · 파크골프시설 유지보수 (19억 원, 10곳)" },
+              { type: "신규", text: "2027 부산브릿지마라톤대회 (7억 원) · 전국(장애인) 생활체육대축전 (93억 원)" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "p2",
+        num: "PILLAR 02",
+        title: "미래를 열어가는 혁신경제도시",
+        budget: "1조 32억 원 (+24.9%)",
+        tasks: [
+          {
+            title: "1. 민생경제 활력 제고",
+            budget: "3,858억 원 (+1,420억)",
+            items: [
+              { type: "변경", text: "지역사랑상품권 인센티브 보상금 (1,200억 원, 연중 10% 캐시백·월 50만 원 한도)" },
+              { type: "신규", text: "1만원 임대료 빈점포 다시채움 프로젝트 (5억 원, 5개 권역 50개 점포)" },
+              { type: "확대", text: "소상공인특별자금(663억 원) · 중소기업운전자금(465억 원) 이차보전금 (신규 1.32조 정책자금)" },
+              { type: "확대", text: "부산신용보증재단 출연 (52억 원)" }
+            ]
+          },
+          {
+            title: "2. 지역산업 혁신생태계 조성",
+            budget: "1,343억 원 (+95억)",
+            items: [
+              { type: "마무리", text: "부산 그린스타트업타운 조성 (30억 원) · 글로벌 창업허브 부산 조성 (20억 원)" },
+              { type: "신규", text: "해양수도 벤처펀드 조성 (50억 원)" },
+              { type: "확대", text: "전력반도체 특화단지 테스트베드 구축 (151억 원)" },
+              { type: "계속", text: "SMR 보조기기 제작지원센터 구축 (24억 원)" },
+              { type: "신규", text: "28개 산업단지 유치업종 확대 용역 (6억 원) · 서부산스마트밸리 문화선도산단 (15억 원)" }
+            ]
+          },
+          {
+            title: "3. 미래성장 인재·연구 혁신",
+            budget: "3,742억 원 (+40억)",
+            items: [
+              { type: "신규", text: "동남권 지역자율 R&D 사업 (15억 원) · 동남권 공유대학 운영 (45억 원)" },
+              { type: "신규", text: "탄성소재연구소 관리·운영 지원 (8억 원, '27년 하반기 개소)" },
+              { type: "마무리", text: "중입자가속기 구축 지원 (2억 원, 중입자치료센터 '27년 말 개소)" },
+              { type: "변경", text: "지역성장 인재양성체계 구축 (1,440억 원, 글로컬 대학 국가직접 추진 전환 반영)" },
+              { type: "신규", text: "부산청년미래인재학교 운영 (15억 원)" }
+            ]
+          },
+          {
+            title: "4. 청년이 모여드는 미래도시",
+            budget: "1,089억 원 (+447억)",
+            items: [
+              { type: "확대", text: "중소기업 청년 근속장려 지원 (35억 원, 3년 이상 근속 시 2년간 최대 240만 원)" },
+              { type: "신규", text: "부산청년 첫경력 보장사업 (공공형 84억 원·300명 / 민간형 177억 원·700명)" },
+              { type: "신규", text: "청년 월세플러스 지원 (25억 원, 무주택 청년 월 20만 원) · 청년 자기 탐색 보장제 (2억 원)" },
+              { type: "확대", text: "청년 임차보증금 대출이자 (25억 원) · 청년 자산형성 지원 (187억 원, 7천 명)" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "p3",
+        num: "PILLAR 03",
+        title: "어디나 살기좋은 균형성장도시",
+        budget: "1조 7,519억 원 (+12.8%)",
+        tasks: [
+          {
+            title: "1. 미래지향적 도시공간 혁신",
+            budget: "3,906억 원 (+146억)",
+            items: [
+              { type: "마무리", text: "중앙대로 확장공사 (558억 원, '27.6. 준공) · 15분 우리동네 망미동 (69억 원)" },
+              { type: "확대", text: "엄궁대교 건설 (530억 원) · 승학터널 민간투자사업 (286억 원)" },
+              { type: "확대", text: "수정산터널 민자 재정지원 (186억 원, '27.4. 통행료 무료화)" },
+              { type: "신규", text: "2040년 부산도시기본계획(변경) 수립 (5억 원) · 도시공간혁신 마스터플랜 (2억 원)" }
+            ]
+          },
+          {
+            title: "2. 현장중심 스마트 안전도시",
+            budget: "2,009억 원 (+437억)",
+            items: [
+              { type: "신규", text: "공장·창고 화재안전 실태조사 (24억 원, 9,083동)" },
+              { type: "확대", text: "구급차량·장비 구입 (38억 원, 특수구급차 21대) · 소방차량 보강 (55억 원, 16대)" },
+              { type: "마무리", text: "민락1지구 자연재해위험지 (58억 원) · 반여1지구 풍수해 생활권 (49억 원)" },
+              { type: "마무리", text: "영선3지구 붕괴위험지 (12억 원) 등 자연재해·풍수해·붕괴위험지 22곳 정비" }
+            ]
+          },
+          {
+            title: "3. 저탄소 그린·파크시티 조성",
+            budget: "4,570억 원 (+1,001억)",
+            items: [
+              { type: "신규", text: "시민 기후보험 가입 지원 (8억 원, 온열·한랭·감염병 진단비 10만 원 등)" },
+              { type: "확대", text: "전기자동차 구매지원 (903억 원, 9,400대)" },
+              { type: "마무리", text: "동천본류 비점오염 저감사업 (133억 원, '27.12.) · 사상숲체험 교육관 (33억 원)" },
+              { type: "신규", text: "동물원 허가요건 이행 시설 개선 (30억 원) · 어린이대공원 노후관로 정비 (17억 원)" }
+            ]
+          },
+          {
+            title: "4. 지속가능한 시민교통 체계 구축",
+            budget: "7,034억 원 (+401억)",
+            items: [
+              { type: "확대", text: "대중교통비 환급 지원 (555억 원, K-패스) → '27.5. 부산형 통합패스 일원화" },
+              { type: "마무리", text: "대중교통 통합할인제 (200억 원, 동백패스) → 부산형 통합패스 전환" },
+              { type: "신규", text: "도시철도 양산선 운영 지원 (38억 원, '27.1. 개통 및 2호선 연결구간)" },
+              { type: "확대", text: "교통안전시설 노면표시 설치 (33억 원, 불량구간 30km 정비)" }
+            ]
+          }
+        ]
+      },
+      {
+        id: "p4",
+        num: "PILLAR 04",
+        title: "모두가 건강한 시민행복도시",
+        budget: "9조 540억 원 (+11.9%)",
+        tasks: [
+          {
+            title: "1. 두터운 복지로 함께하는 상생도시",
+            budget: "4조 3,438억 원 (+5,928억)",
+            items: [
+              { type: "확대", text: "부산형 통합돌봄 사업 (160억 원, 14,000→20,000명)" },
+              { type: "확대", text: "긴급복지 (372억 원, 생계비 30만 원 선지급 '우선드림긴급복지' 신설)" },
+              { type: "확대", text: "장애인연금 지급 (1,212억 원, 3급 단일장애인까지 확대)" },
+              { type: "신규", text: "발달장애인 배상책임보험 가입 지원 (7억 원, 배상 3천만·상해 최대 1억)" },
+              { type: "확대", text: "전세피해 임차인 민간주택 월세 지원 (16억 원, 2년→3년 연장)" }
+            ]
+          },
+          {
+            title: "2. 활기찬 내일을 여는 행복도시",
+            budget: "3조 332억 원 (+2,317억)",
+            items: [
+              { type: "확대", text: "기초연금 지급 (2조 3,931억 원, 연금액 34만 9천→38만 원)" },
+              { type: "확대", text: "노인요양시설 종사자 복지수당 (29억 원, 60세 이상 확대 3,951명)" },
+              { type: "신규", text: "50+복합지원센터 운영 (19억 원) · 시니어 커리어링크 지원 (4억 원)" },
+              { type: "확대", text: "보훈명예수당 지원 (45억 원, 월 5만→6만 원)" }
+            ]
+          },
+          {
+            title: "3. 따뜻한 가정을 지키는 돌봄도시",
+            budget: "1조 3,847억 원 (+1,053억)",
+            items: [
+              { type: "신규", text: "혼인지원금 지급 (118억 원, 가구당 100만 원) · 아이맞이지원금 (330억 원, 첫째 1,000만~셋째 1,500만)" },
+              { type: "신규", text: "교사대아동비율 개선 (341억 원, 0세반 1:2, 1세반 1:4) · 아동기본수당 (133억 원, 월 20만 원)" },
+              { type: "확대", text: "아동수당 지급 (1,976억 원, 만 9세→10세 미만) · 한부모 양육비 (524억 원)" },
+              { type: "변경", text: "어린이집 필요경비 (196억 원, 2세아 행사비 월 1만 원)" },
+              { type: "신규", text: "연제구 청소년문화의 집 건립 (30억 원) · 공공생리대 지원사업 (22억 원)" }
+            ]
+          },
+          {
+            title: "4. 건강한 삶을 지키는 안심도시",
+            budget: "2,923억 원 (+296억)",
+            items: [
+              { type: "확대", text: "산모신생아 건강관리 지원 (171억 원, 7,500→11,000명)" },
+              { type: "신규", text: "해돋이 어린이병원 운영 지원 (4억 원, 평일 오전 7~9시 진료 2곳)" },
+              { type: "확대", text: "부산 어린이병원 건립 (100억 원, 8,340㎡ '27년 착공)" },
+              { type: "확대", text: "부산형 응급환자 이송체계 구축 (13억 원, 순차진료제 2,370명)" },
+              { type: "신규", text: "계약형 지역필수의사제 지원 (13억 원, 전문의 26명)" }
+            ]
+          }
+        ]
+      }
+    ];
+
+    let activePillar = "p1";
+    let activeType = "ALL";
+    let searchQuery = "";
+
+    function renderPillars() {
+      const sel = document.getElementById("pillarSelector");
+      sel.innerHTML = pillarsData.map(p => `
+        <button type="button" class="pillar-tab ${p.id === activePillar ? "active" : ""}" data-pillar="${p.id}">
+          <div class="pillar-tab-num">${p.num}</div>
+          <div class="pillar-tab-name">${p.title}</div>
+          <div class="pillar-tab-budget">${p.budget}</div>
+        </button>
+      `).join("");
+
+      sel.querySelectorAll(".pillar-tab").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activePillar = btn.dataset.pillar;
+          renderPillars();
+          renderTasks();
+        });
+      });
+    }
+
+    function renderTasks() {
+      const grid = document.getElementById("tasksGrid");
+      const q = searchQuery.trim().toLowerCase();
+      const pillar = pillarsData.find(p => p.id === activePillar);
+
+      const pillarColors = { p1: "#0284C7", p2: "#D97706", p3: "#059669", p4: "#E11D48" };
+      const tasksSource = q
+        ? pillarsData.flatMap(p => p.tasks.map(t => ({ ...t, pillarTitle: p.title, color: pillarColors[p.id] })))
+        : pillar.tasks.map(t => ({ ...t, color: pillarColors[pillar.id] }));
+
+      const cardsHtml = tasksSource.map(t => {
+        const filteredItems = t.items.filter(item => {
+          const matchType = activeType === "ALL" || item.type === activeType;
+          const matchQuery = !q || item.text.toLowerCase().includes(q) || t.title.toLowerCase().includes(q);
+          return matchType && matchQuery;
+        });
+        if (filteredItems.length === 0) return "";
+        return `
+          <article class="task-card" style="border-left-color: ${t.color};">
+            <div class="task-head">
+              <div>
+                ${t.pillarTitle ? `<div style="font-size:11px;color:var(--brand-blue);font-weight:600;margin-bottom:2px;">${t.pillarTitle}</div>` : ""}
+                <h3 class="task-title">${t.title}</h3>
+              </div>
+              <span class="task-budget">${t.budget}</span>
+            </div>
+            <ul class="proj-list">
+              ${filteredItems.map(it => `
+                <li class="proj-item">
+                  <span class="status-tag ${it.type}">${it.type}</span>${it.text}
+                </li>
+              `).join("")}
+            </ul>
+          </article>
+        `;
+      }).filter(Boolean).join("");
+
+      grid.innerHTML = cardsHtml || `<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--text-muted);">검색 조건에 해당하는 세부 사업이 없습니다.</div>`;
+    }
+
+    document.getElementById("projectSearch").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderTasks();
+    });
+
+    document.querySelectorAll("#typeFilters .chip-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#typeFilters .chip-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeType = btn.dataset.type;
+        renderTasks();
+      });
+    });
+
+    renderPillars();
+    renderTasks();
+  </script>
+</body>
+</html>
